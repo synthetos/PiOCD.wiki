@@ -1,4 +1,4 @@
-##Compiling OpenOCD on the RaspberryPi:
+## Compiling OpenOCD on the RaspberryPi:
 
 You will need:
 * Raspberry Pi
@@ -57,7 +57,7 @@ cd /usr/share/openocd/board
 sudo wget https://gist.github.com/giseburt/e832ed40e3c77fcf7533/raw/e8c71233970e4d42eed7c3bf4b13390cdcf2a1fd/raspberrypi-due.tcl
 ```
 
-##Wiring it up:
+## Wiring it up:
 
 _TODO: Add images, cleanup description._
 
@@ -78,7 +78,7 @@ The Debug header is the 0.1" male header right next to the JTAG header. You'll u
 
 You'll also need to power the Due separately from the Pi, or you'll get random resets on the Pi.
 
-##Running it:
+## Running it:
 
 Test that it connects properly:
 

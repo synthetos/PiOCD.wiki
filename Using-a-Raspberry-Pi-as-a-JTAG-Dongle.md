@@ -48,7 +48,7 @@ make
 
 *Note:* You might get an error about not having makeinfo. It's not a problem.
 
-*Note:* usbprog and rlink require the older libusb-0.1  libftdi-dev contains libusb-1.0
+*Note:* usbprog and rlink require the older libusb-0.1  (libftdi-dev contains libusb-1.0)
 
 Now, to actually install OpenOCD (You'll probably be asked for your password for any command that starts with `sudo`):
 

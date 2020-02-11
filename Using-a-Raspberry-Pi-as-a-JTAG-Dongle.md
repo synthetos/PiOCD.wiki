@@ -13,7 +13,7 @@ First, get the dependencies, and then grab the code:<br>
 **NOTE: These commands are to be ran on the raspberry pi**
 ```bash
 sudo apt-get update
-sudo apt-get install -y autoconf libtool libftdi-dev textinfo pkg-config pkgconf git
+sudo apt-get install -y autoconf libtool libftdi-dev texinfo pkg-config pkgconf git
 git clone --recursive git://git.code.sf.net/p/openocd/code openocd-git && cd openocd-git
 ```
 
